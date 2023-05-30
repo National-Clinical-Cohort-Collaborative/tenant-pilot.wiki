@@ -41,7 +41,7 @@ Conversion notes:
 
 **Code Table**
 
-This table contains standard OMOP concept IDs for ADRD, which can be copied directly into an OMOP query. (Additionally, ready-to-run OMOP code for this phenotype is available here.) For users without OMOP, ICD-10 codes are shown in the third column. Note that not all OMOP codes map to an ICD-10 code; this is expected. Finally, codes have been divided into an Alzheimer’s group and an “other dementias” group, in the event you would like to query only Alzheimer’s and exclude the other codes.
+This table contains standard OMOP concept IDs for ADRD, which can be copied directly into an OMOP query. (Additionally, ready-to-run OMOP code for this phenotype [is available here](https://github.com/National-COVID-Cohort-Collaborative/tenant-pilot/blob/main/EnclavePhenotypes/ADRDPhenotype.sql).) For users without OMOP, ICD-10 codes are shown in the third column. Note that not all OMOP codes map to an ICD-10 code; this is expected. Finally, codes have been divided into an Alzheimer’s group and an “other dementias” group, in the event you would like to query only Alzheimer’s and exclude the other codes.
 
 
 <table>
