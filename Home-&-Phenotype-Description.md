@@ -27,9 +27,7 @@ Conversion notes:
 
 **Links to Technical Documentation**
 
-The Tenant Model Pilot (TMP) will use the exact same payload extract and submission process used by N3C. For that reason, we are not replicating all technical documentation in this Wiki–but the links below will take you to the relevant information on the N3C GitHub:
-
-
+N3C Clinical will use the exact same payload extract and submission process used by N3C. For that reason, we are not replicating all technical documentation in this Wiki–but the links below will take you to the relevant information on the N3C GitHub:
 
 * [OMOP site submission instructions](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/Instructions-for-Sites:-OMOP-Data-Model)
 * [PCORnet site submission instructions](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/Instructions-for-Sites:--PCORnet-Data-Model)
@@ -37,87 +35,16 @@ The Tenant Model Pilot (TMP) will use the exact same payload extract and submiss
 * [R exporter documentation](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/blob/master/Exporters/RExporter/README.MD)
 
 **Payload Naming Convention**
+The naming convention for N3C Clinical payloads is: <site abbreviation>_clinical_<cdm name>_<data submission date yyyymmdd>.zip. So, as an example, the UNC payload would be named unc_clinical_pcornet_20241121.zip. It is important for you to include the word "clinical" in the file name! This will serve as extra insurance for us to differentiate this payload from your N3C COVID data.
 
-Convention coming soon.
+**New Directory**
+If this is your first time submitting to N3C Clinical, you will need to create a new directory named "clinical" in your existing N3C SFTP folder. This is a one-time step, and creates the location where you will submit all N3C Clinical payloads.
 
 **Phenotype Description**
 
-The TMP uses a different phenotype than N3C–the TMP phenotype is non-disease specific, and is intended to instead capture all patients who have been seen in person at least twice with at least two years of longitudinal data available.
-
-The logic is very simple: we look for patients who have at least two measurements (body weight or diastolic blood pressure), at least two years apart, between 1/1/2018 and the present. PCORnet stores body weight and blood pressure in specific columns in the VITAL table. OMOP stores both body weight and blood pressure records in the MEASUREMENT table. Relevant rows are identified by the concept_ids shown in the table below.
+N3C Clinical uses a different phenotype than N3C–the phenotype is non-disease specific, and is intended to instead capture all patients who have been seen in person at least twice with at least 30 days of longitudinal data available.
 
 Once qualifying patients are identified, those patients’ CDM data from 1/1/2018 through the payload run date is extracted for submission.
 
-_Concept IDs for OMOP Measurements_
-
-
-<table>
-  <tr>
-   <td><strong>Concept ID</strong>
-   </td>
-   <td><strong>Measurement Type</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>4154790
-   </td>
-   <td>Diastolic BP
-   </td>
-  </tr>
-  <tr>
-   <td>4236281
-   </td>
-   <td>Diastolic BP
-   </td>
-  </tr>
-  <tr>
-   <td>4248524
-   </td>
-   <td>Diastolic BP
-   </td>
-  </tr>
-  <tr>
-   <td>3034703
-   </td>
-   <td>Diastolic BP
-   </td>
-  </tr>
-  <tr>
-   <td>4268883
-   </td>
-   <td>Diastolic BP
-   </td>
-  </tr>
-  <tr>
-   <td>3019962
-   </td>
-   <td>Diastolic BP
-   </td>
-  </tr>
-  <tr>
-   <td>3012888
-   </td>
-   <td>Diastolic BP
-   </td>
-  </tr>
-  <tr>
-   <td>36304130
-   </td>
-   <td>Diastolic BP
-   </td>
-  </tr>
-  <tr>
-   <td>4099154
-   </td>
-   <td>Body weight
-   </td>
-  </tr>
-  <tr>
-   <td>3025315 
-   </td>
-   <td>Body weight
-   </td>
-  </tr>
-</table>
 
 
