@@ -23,8 +23,6 @@ Conversion notes:
 ----->
 
 
-**Tenant Model Pilot: Important Information and Phenotype Description**
-
 **Links to Technical Documentation**
 
 N3C Clinical will use the exact same payload extract and submission process used by N3C. For that reason, we are not replicating all technical documentation in this Wiki–but the links below will take you to the relevant information on the N3C GitHub:
