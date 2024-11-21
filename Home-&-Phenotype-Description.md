@@ -35,9 +35,11 @@ N3C Clinical will use the exact same payload extract and submission process used
 * [R exporter documentation](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/blob/master/Exporters/RExporter/README.MD)
 
 **Payload Naming Convention**
+
 The naming convention for N3C Clinical payloads is: <site abbreviation>_clinical_<cdm name>_<data submission date yyyymmdd>.zip. So, as an example, the UNC payload would be named unc_clinical_pcornet_20241121.zip. It is important for you to include the word "clinical" in the file name! This will serve as extra insurance for us to differentiate this payload from your N3C COVID data.
 
 **New Directory**
+
 If this is your first time submitting to N3C Clinical, you will need to create a new directory named "clinical" in your existing N3C SFTP folder. This is a one-time step, and creates the location where you will submit all N3C Clinical payloads.
 
 **Phenotype Description**
