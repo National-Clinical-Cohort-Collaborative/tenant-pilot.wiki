@@ -1,0 +1,14 @@
+If your site is participating in the Cancer Enclave, you may be asked to submit your NAACCR-format cancer registry data along with your EHR data. Instructions and helper files for compiling and submitting your NAACCR data [can be found here](https://github.com/National-Clinical-Cohort-Collaborative/tenant-pilot/tree/main/EnclaveSpecificFiles/CancerEnclave). A key to the function of each of those files follows:
+
+* **Project Plan.docx**: Read this first! This goes over the entire process of compiling and submitting your NAACCR data.
+* **FilePro FINAL OUTPUT NO PHI.fld**: This file works with the FilePro software. Its use is described in the Project Plan document.
+* **FilePro Output Column List.fld**: This file works with the FilePro software. Its use is described in the Project Plan document.
+* **V23V24_NAACCR_PHI_columns.csv**: This is a list of NAACCR items that we identified as having a risk to contain PHI via manual review. You should ensure that you are not sending these columns in your extract. In addition to removing these columns, you should do your own manual review of your extract to ensure that there are not columns beyond those listed here that should be removed. We cannot guarantee that this list of fields is complete or valid for every site.
+* **naaccr_manifest.csv**: When you submit your NAACCR data, we ask that you also fill in this table with information specific to your site and your data extract. You will submit this manifest table as a separate file alongside your NAACCR file. This file is just a sample. Please replace the UNC information with your own information before submitting.
+* **v24_NAACCR_schema_011625.csv**: This file contains a header row only, as a demonstration of the format we are expecting for your final NAACCR file. Note that the first column is intended to contain the N3C person ID--the same person ID used in your EHR data submission.
+
+**How to submit:**
+* You will submit your NAACCR files to the same SFTP directory where you put your N3C Clinical EHR data. 
+* We are expecting two files: the NAACCR data file, formatted as per the instructions, as well as the manifest file. Please do not zip these files--just upload them to the directory as they are.
+* Naming convention for NAACCR data file: <site abbreviation>_NAACCR_data_<mmddyyyy>.csv (_ex: unc_NAACCR_data_01222025_)
+* Naming convention for manifest: <site abbreviation>_NAACCR_manifest_<mmddyyyy>.csv (_ex: unc_NAACCR_manifest_01222025_)
