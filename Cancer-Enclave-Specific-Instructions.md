@@ -10,7 +10,7 @@ If your site is participating in the Cancer Enclave, you may be asked to submit 
 >--OUTPUT_FILE: NAACCR_manifest.csv\
  select\
  '@siteAbbrev' as site_abbrev, --ex: UNC\
- '@siteName'    AS site_name, --ex: University of North Carolina\
+ '@siteName'    as site_name, --ex: University of North Carolina\
    '@contactName' as contact_name, --ex: Emily Pfaff\
    '@contactEmail' as contact_email, --ex: epfaff@email.unc.edu\
    '@naaccrVersion' as naaccr_version, -- ex: v24\
