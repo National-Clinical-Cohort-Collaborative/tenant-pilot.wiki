@@ -7,15 +7,15 @@ If your site is participating in the Cancer Enclave, you may be asked to submit 
 * **v24_NAACCR_schema_011625.csv**: This file contains a header row only, as a demonstration of the format we are expecting for your final NAACCR file. Note that the first column is intended to contain the N3C person ID--the same person ID used in your EHR data submission.
 * **naaccr_manifest.csv**: When you submit your NAACCR data, we ask that you also fill in this table with information specific to your site and your data extract. You will submit this manifest table as a separate file alongside your NAACCR file. This file is just a sample. Please replace the UNC information with your own information before submitting. Here is some code to help produce the NAACCR manifest csv:
 >--MANIFEST TABLE: CHANGE PER YOUR SITE'S SPECS   
->--OUTPUT_FILE: MANIFEST.csv\
+>--OUTPUT_FILE: NAACCR_manifest.csv\
  select\
- '@siteAbbrev' as SITE_ABBREV, --ex: UNC\
- '@siteName'    AS SITE_NAME, --ex: University of North Carolina\
-   '@contactName' as CONTACT_NAME, --ex: Emily Pfaff\
-   '@contactEmail' as CONTACT_EMAIL, --ex: epfaff@email.unc.edu\
-   '@naaccrVersion' as NAACCR_VERSION, -- ex: v24\
-   '@dataLagMonths' as DATA_LAG_MONTHS, --report cancer registry data lag in months. ex: 6 for 6months\
-   '@naaccrExtractDate' as NAACCR_EXTRACT_DATE --YYYYMMDD
+ '@siteAbbrev' as site_abbrev, --ex: UNC\
+ '@siteName'    AS site_name, --ex: University of North Carolina\
+   '@contactName' as contact_name, --ex: Emily Pfaff\
+   '@contactEmail' as contact_email, --ex: epfaff@email.unc.edu\
+   '@naaccrVersion' as naaccr_version, -- ex: v24\
+   '@dataLagMonths' as data_lag_months, --report cancer registry data lag in months. ex: 6 for 6months\
+   '@naaccrExtractDate' as naaccr_extract_date --YYYYMMDD
   
 
   
