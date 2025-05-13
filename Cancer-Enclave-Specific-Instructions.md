@@ -5,7 +5,19 @@ If your site is participating in the Cancer Enclave, you may be asked to submit 
 * **FilePro Output Column List.fld**: This file works with the FilePro software. Its use is described in the Project Plan document.
 * **V23V24_NAACCR_PHI_columns.csv**: This is a list of NAACCR items that we identified as having a risk to contain PHI via manual review. You should ensure that you are not sending these columns in your extract. In addition to removing these columns, you should do your own manual review of your extract to ensure that there are not columns beyond those listed here that should be removed. We cannot guarantee that this list of fields is complete or valid for every site.
 * **v24_NAACCR_schema_011625.csv**: This file contains a header row only, as a demonstration of the format we are expecting for your final NAACCR file. Note that the first column is intended to contain the N3C person ID--the same person ID used in your EHR data submission.
-* **naaccr_manifest.csv**: When you submit your NAACCR data, we ask that you also fill in this table with information specific to your site and your data extract. You will submit this manifest table as a separate file alongside your NAACCR file. This file is just a sample. Please replace the UNC information with your own information before submitting.
+* **naaccr_manifest.csv**: When you submit your NAACCR data, we ask that you also fill in this table with information specific to your site and your data extract. You will submit this manifest table as a separate file alongside your NAACCR file. This file is just a sample. Please replace the UNC information with your own information before submitting. Here is some code to help produce the NAACCR manifest csv:
+`--MANIFEST TABLE: CHANGE PER YOUR SITE'S SPECS
+--OUTPUT_FILE: MANIFEST.csv
+select
+   '@siteAbbrev' as SITE_ABBREV,
+   '@siteName'    AS SITE_NAME,
+   '@contactName' as CONTACT_NAME,
+   '@contactEmail' as CONTACT_EMAIL,
+   '@naaccrVersion' as NAACCR_VERSION, -- ex: v24
+   '@dataLagMonths' as DATA_LAG_MONTHS, --report cancer registry data lag in months. ex: 6 for 6months
+   '@naaccrExtractDate' as NAACCR_EXTRACT_DATE, --YYYYMMDD
+   CAST(GETDATE() as datetime) as RUN_DATE`
+
 
 **How to submit:**
 * You will submit your NAACCR files to the same SFTP directory where you put your N3C Clinical EHR data. 
