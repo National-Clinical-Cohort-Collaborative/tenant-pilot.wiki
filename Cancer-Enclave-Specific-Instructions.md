@@ -10,5 +10,5 @@ If your site is participating in the Cancer Enclave, you may be asked to submit 
 **How to submit:**
 * You will submit your NAACCR files to the same SFTP directory where you put your N3C Clinical EHR data. 
 * We are expecting two files: the NAACCR data file, formatted as per the instructions, as well as the manifest file. Please do not zip these files--just upload them to the directory as they are.
-* Naming convention for NAACCR data file: <site abbreviation>_NAACCR_<yyyymmdd>.csv (_ex: unc_NAACCR_20250122)
-* Naming convention for manifest: <site abbreviation>_NAACCR_manifest_<yyyymmdd>.csv (_ex: unc_NAACCR_manifest_20250122)
+* Naming convention for NAACCR data file: SiteAbbrev_NAACCR_yyyymmdd.csv (_ex: unc_NAACCR_20250122)
+* Naming convention for manifest: SiteAbbrev_NAACCR_manifest_yyyymmdd.csv (_ex: unc_NAACCR_manifest_20250122)
